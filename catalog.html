@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalog | Al-Aqsa University Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <header>
+        <div class="container header-content">
+            <a class="logo" href="index.html">
+                <span class="logo-mark" aria-hidden="true">UL</span>
+                <span>Al-Aqsa University Library</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="catalog.html" class="active" aria-current="page">Catalog</a>
+                <a href="book.html">Book Details</a>
+                <a href="membership.html">Membership</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container section-space">
+            <h1>Book Catalog</h1>
+            <p>Explore our sample collection by subject.</p>
+            <div class="filter">
+                <label for="category">Filter by category:</label>
+                <select id="category">
+                    <option value="All">All Books</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Science">Science</option>
+                    <option value="Languages">Languages</option>
+                </select>
+            </div>
+            <div class="books">
+                <article class="book-card" data-category="Programming">
+                    <img src="images/html.jpg" alt="Illustrated cover of Learning HTML &amp; CSS">
+                    <div class="card-content">
+                        <h3>Learning HTML &amp; CSS</h3>
+                        <p class="category">Programming</p>
+                        <p>A beginner-friendly introduction to building web pages.</p>
+                        <a class="button" href="book.html#html">View Details</a>
+                    </div>
+                </article>
+                <article class="book-card" data-category="Programming">
+                    <img src="images/java.jpg" alt="Illustrated cover of Java Programming">
+                    <div class="card-content">
+                        <h3>Java Programming</h3>
+                        <p class="category">Programming</p>
+                        <p>Learn the basic concepts of object-oriented programming.</p>
+                        <a class="button" href="book.html#java">View Details</a>
+                    </div>
+                </article>
+                <article class="book-card" data-category="Programming">
+                    <img src="images/algorithms.webp" alt="Illustrated cover of Data Structures">
+                    <div class="card-content">
+                        <h3>Data Structures</h3>
+                        <p class="category">Programming</p>
+                        <p>Explore lists, stacks, queues and basic algorithms.</p>
+                        <a class="button" href="book.html#algorithms">View Details</a>
+                    </div>
+                </article>
+                <article class="book-card" data-category="Science">
+                    <img src="images/physics.jpg" alt="Illustrated cover of Introduction to Physics">
+                    <div class="card-content">
+                        <h3>Introduction to Physics</h3>
+                        <p class="category">Science</p>
+                        <p>An introduction to motion, energy and electricity.</p>
+                        <a class="button" href="book.html#physics">View Details</a>
+                    </div>
+                </article>
+                <article class="book-card" data-category="Science">
+                    <img src="images/math.jpg" alt="Illustrated cover of Basic Mathematics">
+                    <div class="card-content">
+                        <h3>Basic Mathematics</h3>
+                        <p class="category">Science</p>
+                        <p>Practice algebra, functions and mathematical reasoning.</p>
+                        <a class="button" href="book.html#math">View Details</a>
+                    </div>
+                </article>
+                <article class="book-card" data-category="Languages">
+                    <img src="images/english.jpg" alt="Illustrated cover of Academic English">
+                    <div class="card-content">
+                        <h3>Academic English</h3>
+                        <p class="category">Languages</p>
+                        <p>Build reading and writing skills for university study.</p>
+                        <a class="button" href="book.html#english">View Details</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <section>
+                <h3>Al-Aqsa University Library</h3>
+                <p>Discover books and expand your knowledge.</p>
+            </section>
+            <section>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="catalog.html">Catalog</a>
+                <a href="book.html">Book Details</a>
+                <a href="membership.html">Membership</a>
+            </section>
+            <section>
+                <h3>Library Resources</h3>
+                <p>Programming, Science and Languages.</p>
+                <p>Student practice website</p>
+            </section>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Al-Aqsa University Library</p>
+            <p>
+               Designed and developed by:
+              <span class="developer-name">Eng. Mohammed Almasry</span>
+            </p>
+                </div>
+    </footer>
+    <script src="script.js"></script>
+
+
+   <a href="#top" class="back-to-top"
+   aria-label="Back to top"></a>
+</body>
+</html>

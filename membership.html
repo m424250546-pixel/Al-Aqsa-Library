@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership | Al-Aqsa University Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <header>
+        <div class="container header-content">
+            <a class="logo" href="index.html">
+                <span class="logo-mark" aria-hidden="true">UL</span>
+                <span>Al-Aqsa University Library</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="catalog.html">Catalog</a>
+                <a href="book.html">Book Details</a>
+                <a href="membership.html" class="active" aria-current="page">Membership</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container section-space membership-page">
+            <h1>Library Membership</h1>
+            <p>Practice completing a library membership form.</p>
+            <form class="membership-form" action="membership.html#membership-form" id="membership-form">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required>
+
+                <label for="student-id">Student ID</label>
+                <input type="text" id="student-id" required>
+
+                <label for="department">Department</label>
+                <select id="department" required>
+                    <option value="">Choose your department</option>
+                    <option>Computer Science</option>
+                    <option>Science</option>
+                    <option>Languages</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="message">Notes (optional)</label>
+                <textarea id="message" rows="4"></textarea>
+
+                <button class="button" type="submit">Join the Library</button>
+                <p class="form-note">Practice form only. No information is stored or sent.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <section>
+                <h3>Al-Aqsa University Library</h3>
+                <p>Discover books and expand your knowledge.</p>
+            </section>
+            <section>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="catalog.html">Catalog</a>
+                <a href="book.html">Book Details</a>
+                <a href="membership.html">Membership</a>
+            </section>
+            <section>
+                <h3>Library Resources</h3>
+                <p>Programming, Science and Languages.</p>
+                <p>Student practice website</p>
+            </section>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Al-Aqsa University Library</p>
+            <p>
+               Designed and developed by:
+              <span class="developer-name">Eng. Mohammed Almasry</span>
+            </p>        </div>
+    </footer>
+
+
+   <a href="#top" class="back-to-top"
+   aria-label="Back to top"></a>
+</body>
+</html>
